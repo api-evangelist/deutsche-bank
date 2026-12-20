@@ -74,6 +74,9 @@ artifacts:
   heartbeat/2026-12-04.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-18.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -84,6 +87,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -147,6 +153,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/deutsche-bank-lifecycle.yml:
@@ -455,6 +464,39 @@ artifacts:
   openapi/deutsche-bank-transactions-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/deutsche-bank-alias-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-apple-pay-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-authorization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-callback-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-cancel-sepa-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-cancel-sepa-instant-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-cash-account-opening-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-cash-account-openings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-cash-accounts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-create-sepa-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-create-sepa-instant-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/deutsche-bank-dbapi-addresses-v2-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -542,6 +584,63 @@ artifacts:
   overlays/deutsche-bank-dbapi-verifyCustomer-v1-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/deutsche-bank-employee-share-plan-securities-account-opening-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-escore-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-forgerock-auth-tree-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-forgerock-oauth-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-forgerock-session-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-forms-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-details-for-sepa-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-details-for-sepa-instant-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-status-for-sepa-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-status-for-sepa-instant-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-vop-details-for-sepa-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-get-vop-details-for-sepa-instant-credit-transfers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-google-pay-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-headless-3-d-secure-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-iframe-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-info-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-investments-order-subscription-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-loan-offers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-managed-mandate-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/deutsche-bank-merchant-solution-callback-v2-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
@@ -563,14 +662,74 @@ artifacts:
   overlays/deutsche-bank-oneid-fakerock-v1-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/deutsche-bank-order-change-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-order-delete-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-order-details-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-order-entry-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-order-expense-report-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/deutsche-bank-password-encryption-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/deutsche-bank-password-encryption-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-payment-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-payment-link-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-processing-orders-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-reachability-status-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-risk-management-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-second-factor-retry-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-security-statics-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-support-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   overlays/deutsche-bank-swaggers-api-certification-overlay.yaml:
     method: derived
     evidence: declared in the artifact
+  overlays/deutsche-bank-swaggers-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/deutsche-bank-tenants-api-certification-overlay.yaml:
     method: derived
+    evidence: declared in the artifact
+  overlays/deutsche-bank-tenants-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-transaction-analysis-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-transaction-authorization-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-transaction-subscription-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/deutsche-bank-transactions-api-phrasing-overlay.yaml:
+    method: generated
     evidence: declared in the artifact
   packages/deutsche-bank-packages.yml:
     method: searched
